@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,17 +10,16 @@
 </head>
 
 <body>
- <!-- ===== Header ===== -->
+
+    <!-- Header -->
     <header>
-        
+
         <nav class="navbar">
 
-            <!-- Logo -->
             <div class="logo">
                 노유찬 Portfolio
             </div>
 
-            <!-- Navigation Menu -->
             <ul class="nav-menu">
                 <li><a href="#hero">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -28,19 +28,23 @@
             </ul>
 
         </nav>
+
     </header>
+
     <main>
 
-        <!-- Hero Section -->
-    <section class="hero" id="hero">
+<!-- ================= Hero Section =================== -->
+<section id="hero" class="hero">
 
-        <div class="hero-text">
+    <div class="container">
+
+        <div class="hero-content">
 
             <p class="intro">안녕하세요.</p>
 
             <h1>
                 정보보안 엔지니어를 꿈꾸는<br>
-                <span>노유신</span>입니다.
+                <span>노유찬</span>입니다.
             </h1>
 
             <p class="description">
@@ -49,11 +53,9 @@
             </p>
 
             <div class="hero-buttons">
-
-                <a href="#" class="btn primary">Portfolio</a>
+                <a href="#projects" class="btn primary">Projects</a>
 
                 <a href="#" class="btn secondary">GitHub</a>
-
             </div>
 
         </div>
@@ -61,37 +63,266 @@
         <div class="hero-image">
 
             <div class="profile-circle">
-                Profile
+                <img src="images/profile.jpg" alt="노유찬 프로필">
             </div>
 
         </div>
 
-    </section>
-
-   <!-- =================  Hero Section =================== -->
-<section id="hero" class="hero">
+    </div>
 
 </section>
 
-<!-- =================== About Section ================ -->
+<!-- ================= About Section ================= -->
 <section id="about" class="about">
 
+    <div class="container">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+
+            <div class="card">
+
+                <h3>👤 About</h3>
+
+                <p>
+                    안녕하세요.<br><br>
+
+                    정보보안 엔지니어를 목표로
+                    웹, 시스템, 네트워크 보안을 공부하고 있습니다.
+                    새로운 기술을 배우고 실습하며
+                    꾸준히 성장하는 개발자가 되고자 합니다.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>💻 Skills</h3>
+
+                <ul class="skill-list">
+
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Linux</li>
+                    <li>Ubuntu</li>
+                    <li>Git</li>
+                    <li>GitHub</li>
+
+                </ul>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🏆 Certificates</h3>
+
+                <ul class="certificate-list">
+
+                    <li>정보보안산업기사</li>
+                    <li>네트워크관리사 2급</li>
+                    <li>리눅스마스터 (취득 예정)</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<!-- ============== Projects Section ================== -->
+<!-- ================= Projects Section ================= -->
 <section id="projects" class="projects">
 
+    <div class="container">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                 <div class="project-image">
+        <img src="images/project1.jpg" alt="Security Portfolio">
+    </div>
+    <div class="project-content">
+        <h3>💻 Security Portfolio</h3>
+
+                <p>
+                    HTML, CSS, JavaScript를 이용하여 제작한
+                    정보보안 포트폴리오 홈페이지입니다.
+                </p>
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <div class="project-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Demo</a>
+
+        </div>
+    </div>
+            </div>
+
+            <div class="project-card">
+<div class="project-image">
+        <img src="images/project2.jpg" alt="Security Portfolio">
+    </div>
+     <div class="project-content">
+<h3>🐧 Ubuntu Linux Practice</h3>
+
+                <p>
+                    Ubuntu 환경 구축 및 Linux 명령어 실습 프로젝트입니다.
+                </p>
+              <div class="project-tech">
+                    <span>Ubuntu</span>
+                    <span>Linux</span>
+                </div>
+                <div class="project-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Demo</a>
+
+        </div>
+     </div>
+            </div>
+
+            <div class="project-card">
+<div class="project-image">
+        <img src="images/project3.jpg" alt="Security Portfolio">
+    </div>
+     <div class="project-content">
+        <h3>🌐 Web Hacking Lab</h3>
+
+                <p>
+                    웹 보안 취약점과 모의해킹을 실습하며 학습한 프로젝트입니다.
+                </p>
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>Security</span>
+                </div>
+                <div class="project-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Demo</a>
+
+        </div>
+     </div>
+            </div>
+
+            <div class="project-card">
+ <div class="project-image">
+        <img src="images/project1.jpg" alt="Security Portfolio">
+    </div>
+    <div class="project-content">
+        <h3>🛡️ Security Tools</h3>
+
+                <p>
+                    Python을 활용한 보안 도구를 직접 개발하는 프로젝트입니다.
+                </p>
+<div class="project-tech">
+                    <span>Python</span>
+                    <span>Security</span>
+                </div>
+                 <div class="project-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Demo</a>
+
+        </div>
+    </div>
+            </div>
+
+            <div class="project-card">
+ <div class="project-image">
+        <img src="images/project1.jpg" alt="Security Portfolio">
+    </div>
+    <div class="project-content">
+<h3>📊 Log Analysis</h3>
+
+                <p>
+                    보안 로그를 분석하고 침해 징후를 탐지하는 프로젝트입니다.
+                </p>
+
+                <div class="project-tech">
+                    <span>Linux</span>
+                    <span>Log</span>
+                </div>
+                <div class="project-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Demo</a>
+
+        </div>
+    </div>
+            </div>
+
+            <div class="project-card">
+<div class="project-image">
+        <img src="images/project1.jpg" alt="Security Portfolio">
+    </div>
+       <div class="project-content">
+        <h3>🚧 Coming Soon</h3>
+
+                <p>
+                    앞으로 진행할 프로젝트가 추가될 예정입니다.
+                </p>
+
+                <div class="project-tech">
+                    <span>Coming Soon</span>
+                </div>
+                 <div class="project-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Demo</a>
+
+        </div>
+       </div>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<!-- ================ Contact Section ================== -->
+<!-- ================= Contact Section ================= -->
 <section id="contact" class="contact">
 
+    <div class="container">
+
+        <h2 class="section-title">Contact</h2>
+
+        <p class="contact-text">
+            함께 성장하고 협업할 기회를 기다리고 있습니다.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="mailto:example@email.com">Email</a>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section style="height:100vh; background:red;">
-</section>
 </main>
 
     <script src="script.js"></script>
+
 </body>
+
 </html>

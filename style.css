@@ -1,0 +1,62 @@
+/* ===== Reset ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Navigation ===== */
+
+.navbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 80px;
+
+    background: #111827;
+
+    color: white;
+}
+
+.logo {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #00E5FF;
+}
+
+.nav-menu {
+
+    display: flex;
+
+    list-style: none;
+
+    gap: 40px;
+}
+
+.nav-menu a {
+
+    text-decoration: none;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+
+    color: #00E5FF;
+}
